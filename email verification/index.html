@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Email Validator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h2>Email Validator</h2>
+
+    <form id="emailForm">
+     <div class="form-grp">
+         <input 
+        type="text" 
+        id="email" 
+        name="email"
+        placeholder="Enter your email"
+        autocomplete="off"
+      />
+       <small class="error" id="emailerror"></small>
+     </div>
+      <div class="form-grp">
+        <input type="password" id="pass" placeholder="Enter your password">
+        <small class="error" id="passerror"></small>
+      </div>
+
+      <button type="submit">Validate Email</button>
+
+      <p id="result">There is an Error</p>
+    </form>
+  </div>
+
+  <!-- JS file -->
+  <script src="script.js"></script>
+</body>
+</html>
+
